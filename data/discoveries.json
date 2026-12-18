@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-12-17T19:48:38.051858+00:00",
+  "generatedAt": "2026-12-18T19:51:30.629588+00:00",
   "method": "Google News RSS discovery, limited to items published in the last 60 days; publisher metadata must match allowlisted official domains; publisher pages are not crawled",
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUNBZl8yaVFzT2ZTeEZIWXBMOGxRai1mWWs1SGZwTzByODFHclp3YVlERW5oU0VwdUcxQTRaZERoU3RDMHo3VTJSY2x3Uzk1ZklINWtsbm5mdnBDQ0Z4NmpSZ20zdkNucXdJTEhiTVpfbVp0LTZCWXJkVVUwVWNRNUUtak5DMHItd0kyVi1SaVFqaFA2TWFIaHg3S1dHakt6MERkdkwwWWUzT25GS3RCTGVmZHJ0cURqMHRya2pqSkxpR2FTLXJINFFwMi1UZjlWM0xxUEpJZUUxMlFZS2p6NnlnR09yLWEzb0FWVWdTSVFsZw?oc=5",
+      "game": "Pokémon",
+      "title": "Pokémon TCG: Prize Pack—Series Ten Card List - Pokemon.com",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUNBZl8yaVFzT2ZTeEZIWXBMOGxRai1mWWs1SGZwTzByODFHclp3YVlERW5oU0VwdUcxQTRaZERoU3RDMHo3VTJSY2x3Uzk1ZklINWtsbm5mdnBDQ0Z4NmpSZ20zdkNucXdJTEhiTVpfbVp0LTZCWXJkVVUwVWNRNUUtak5DMHItd0kyVi1SaVFqaFA2TWFIaHg3S1dHakt6MERkdkwwWWUzT25GS3RCTGVmZHJ0cURqMHRya2pqSkxpR2FTLXJINFFwMi1UZjlWM0xxUEpJZUUxMlFZS2p6NnlnR09yLWEzb0FWVWdTSVFsZw?oc=5",
+      "source": "Pokemon.com",
+      "sourceUrl": "https://mcdn.pokemon.com",
+      "published": "Thu, 17 Dec 2026 22:31:00 GMT",
+      "summary": "Pokémon TCG: Prize Pack—Series Ten Card List &nbsp;&nbsp; Pokemon.com",
+      "status": "Needs manual verification",
+      "cost": "Unknown",
+      "confirmedFree": false,
+      "note": "Candidate only. Check the official terms, eligibility, total cost, deposit/subscription requirements, region, and expiry before treating this as free."
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXVqaVYtYVBjdVZkdV9OU2N5TU9Zcl9BNS1yQmg3VG43WjBfZzFlQlBlcE1TQUtBOTY4YW56UDBzSDZqdGl3OFpJNXI5R0NTVFR3SXd4V2gwelJPMktxOUNTT0RCZmtZMHUzQXhYUk5zQThJN0R0R3Y1SGdlZWVYSmxPemV2WHhZS1RuejlFR0lqeUVPQVNrWFlZa0xSYXpfU2hZdEVIZG4xTjQ?oc=5",
       "game": "Pokémon",
@@ -11,20 +25,6 @@
       "sourceUrl": "https://www.pokemon.com",
       "published": "Thu, 17 Dec 2026 16:06:21 GMT",
       "summary": "Receive Play! Pokémon Prize Pack Series Ten at Your Local Play! Pokémon Store &nbsp;&nbsp; Pokemon.com",
-      "status": "Needs manual verification",
-      "cost": "Unknown",
-      "confirmedFree": false,
-      "note": "Candidate only. Check the official terms, eligibility, total cost, deposit/subscription requirements, region, and expiry before treating this as free."
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUXNvVXpIV1piZWotdkxOT2VUd3VxeDNWckZnSndKWFRzZTJQY3B0RXBJVDEwb3dNbGNoc0FGTWt6RENLRFZUcGR1b3M2cVNmNEpkM2h2LVNjanRacjFpdFpfOWR5WXVablo0R3RsOFltU05sTmc1T3pvV3J3SXBuTUZ3aW9URFdDbU5HcEcyc1UwQ3g0YjRpUg?oc=5",
-      "game": "Pokémon",
-      "title": "New Prizes Are Coming to Play! Pokémon Stores in December 2026 - Pokemon.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUXNvVXpIV1piZWotdkxOT2VUd3VxeDNWckZnSndKWFRzZTJQY3B0RXBJVDEwb3dNbGNoc0FGTWt6RENLRFZUcGR1b3M2cVNmNEpkM2h2LVNjanRacjFpdFpfOWR5WXVablo0R3RsOFltU05sTmc1T3pvV3J3SXBuTUZ3aW9URFdDbU5HcEcyc1UwQ3g0YjRpUg?oc=5",
-      "source": "Pokemon.com",
-      "sourceUrl": "https://www.pokemon.com",
-      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "summary": "New Prizes Are Coming to Play! Pokémon Stores in December 2026 &nbsp;&nbsp; Pokemon.com",
       "status": "Needs manual verification",
       "cost": "Unknown",
       "confirmedFree": false,
